@@ -1,12 +1,12 @@
 # Hi, I'm Enes Balaban
 
-I am a Computer Programming student at Ege University, interested in software development, data analysis, artificial intelligence, and hardware-based systems.
+I am a Computer Science graduate at Ege University, interested in software development, data analysis, artificial intelligence, and hardware-based systems.
 
 I enjoy building practical projects, learning new technologies, and improving my skills through hands-on development.
 
 ## About Me
 
-- Computer Programming student
+- Computer Science graduate
 - Interested in software development and data analysis
 - Focused on artificial intelligence and hardware-based systems
 - Building my GitHub portfolio step by step
